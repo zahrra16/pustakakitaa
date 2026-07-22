@@ -1,0 +1,224 @@
+{
+    "books": [
+        {
+            "id": "B001",
+            "title": "Algoritma & Pemrograman C++",
+            "author": "Budi Raharjo",
+            "category": "Teknologi",
+            "totalCopies": 5,
+            "availableCopies": 4,
+            "shelfLocation": "Rak T-12"
+        },
+        {
+            "id": "B002",
+            "title": "Laskar Pelangi",
+            "author": "Andrea Hirata",
+            "category": "Fiksi",
+            "totalCopies": 3,
+            "availableCopies": 3,
+            "shelfLocation": "Rak F-02"
+        },
+        {
+            "id": "B003",
+            "title": "Bumi Manusia",
+            "author": "Pramoedya Ananta Toer",
+            "category": "Sastra",
+            "totalCopies": 4,
+            "availableCopies": 2,
+            "shelfLocation": "Rak S-05"
+        },
+        {
+            "id": "B004",
+            "title": "Pengantar Fisika Kuantum",
+            "author": "Dr. Eng. Sutopo",
+            "category": "Sains",
+            "totalCopies": 2,
+            "availableCopies": 1,
+            "shelfLocation": "Rak S-09"
+        },
+        {
+            "id": "B005",
+            "title": "Sejarah Nusantara Terlengkap",
+            "author": "Prof. Slamet Muljana",
+            "category": "Sejarah",
+            "totalCopies": 3,
+            "availableCopies": 3,
+            "shelfLocation": "Rak H-03"
+        },
+        {
+            "id": "B006",
+            "title": "Biografi B.J. Habibie",
+            "author": "A. Makmur Makka",
+            "category": "Biografi",
+            "totalCopies": 2,
+            "availableCopies": 2,
+            "shelfLocation": "Rak B-01"
+        },
+        {
+            "id": "B007",
+            "title": "Bahasa Indonesia",
+            "author": "Novita Rahmdhani",
+            "category": "Sastra",
+            "totalCopies": 5,
+            "availableCopies": 5,
+            "shelfLocation": "Rak T-11"
+        }
+    ],
+    "members": [
+        {
+            "id": "M001",
+            "name": "Aditya Pratama",
+            "phone": "081234567890",
+            "email": "aditya@student.id",
+            "joinDate": "2026-01-10"
+        },
+        {
+            "id": "M002",
+            "name": "Indah Lestari",
+            "phone": "082345678901",
+            "email": "indah@student.id",
+            "joinDate": "2026-02-15"
+        },
+        {
+            "id": "M003",
+            "name": "Rian Hidayat",
+            "phone": "083456789012",
+            "email": "rian@student.id",
+            "joinDate": "2026-03-01"
+        }
+    ],
+    "loans": [
+        {
+            "id": "L001",
+            "bookId": "B001",
+            "bookTitle": "Algoritma & Pemrograman C++",
+            "memberId": "M001",
+            "memberName": "Aditya Pratama",
+            "borrowDate": "2026-07-10",
+            "dueDate": "2026-07-17",
+            "status": "Kembali",
+            "fineAmount": 10000
+        },
+        {
+            "id": "L002",
+            "bookId": "B003",
+            "bookTitle": "Bumi Manusia",
+            "memberId": "M002",
+            "memberName": "Indah Lestari",
+            "borrowDate": "2026-07-18",
+            "dueDate": "2026-07-25",
+            "status": "Kembali",
+            "fineAmount": 0
+        },
+        {
+            "id": "L003",
+            "bookId": "B005",
+            "bookTitle": "Sejarah Nusantara Terlengkap",
+            "memberId": "M003",
+            "memberName": "Rian Hidayat",
+            "borrowDate": "2026-07-19",
+            "dueDate": "2026-07-26",
+            "status": "Kembali",
+            "fineAmount": 0
+        },
+        {
+            "id": "L004",
+            "bookId": "B001",
+            "bookTitle": "Algoritma & Pemrograman C++",
+            "memberId": "M001",
+            "memberName": "Aditya Pratama",
+            "borrowDate": "2026-07-22",
+            "dueDate": "2026-07-29",
+            "status": "Kembali",
+            "fineAmount": 0
+        },
+        {
+            "id": "L005",
+            "bookId": "B001",
+            "bookTitle": "Algoritma & Pemrograman C++",
+            "memberId": "M001",
+            "memberName": "Aditya Pratama",
+            "borrowDate": "2026-07-22",
+            "dueDate": "2026-07-29",
+            "status": "Kembali",
+            "fineAmount": 0
+        },
+        {
+            "id": "L006",
+            "bookId": "B001",
+            "bookTitle": "Algoritma & Pemrograman C++",
+            "memberId": "M001",
+            "memberName": "Aditya Pratama",
+            "borrowDate": "2026-07-22",
+            "dueDate": "2026-07-29",
+            "status": "Kembali",
+            "fineAmount": 0
+        },
+        {
+            "id": "L007",
+            "bookId": "B001",
+            "bookTitle": "Algoritma & Pemrograman C++",
+            "memberId": "M001",
+            "memberName": "Aditya Pratama",
+            "borrowDate": "2026-07-22",
+            "dueDate": "2026-07-29",
+            "status": "Kembali",
+            "fineAmount": 0
+        },
+        {
+            "id": "L008",
+            "bookId": "B001",
+            "bookTitle": "Algoritma & Pemrograman C++",
+            "memberId": "M001",
+            "memberName": "Aditya Pratama",
+            "borrowDate": "2026-07-22",
+            "dueDate": "2026-07-29",
+            "status": "Kembali",
+            "fineAmount": 0
+        },
+        {
+            "id": "L009",
+            "bookId": "B001",
+            "bookTitle": "Algoritma & Pemrograman C++",
+            "memberId": "M001",
+            "memberName": "Aditya Pratama",
+            "borrowDate": "2026-07-22",
+            "dueDate": "2026-07-29",
+            "status": "Kembali",
+            "fineAmount": 0
+        },
+        {
+            "id": "L010",
+            "bookId": "B001",
+            "bookTitle": "Algoritma & Pemrograman C++",
+            "memberId": "M001",
+            "memberName": "Aditya Pratama",
+            "borrowDate": "2026-07-22",
+            "dueDate": "2026-07-29",
+            "status": "Dipinjam",
+            "fineAmount": 0
+        },
+        {
+            "id": "L011",
+            "bookId": "B003",
+            "bookTitle": "Bumi Manusia",
+            "memberId": "M002",
+            "memberName": "Indah Lestari",
+            "borrowDate": "2026-07-22",
+            "dueDate": "2026-07-25",
+            "status": "Dipinjam",
+            "fineAmount": 0
+        },
+        {
+            "id": "L012",
+            "bookId": "B004",
+            "bookTitle": "Pengantar Fisika Kuantum",
+            "memberId": "M003",
+            "memberName": "Rian Hidayat",
+            "borrowDate": "2026-07-22",
+            "dueDate": "2026-07-25",
+            "status": "Dipinjam",
+            "fineAmount": 0
+        }
+    ]
+}
